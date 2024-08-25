@@ -11,11 +11,11 @@ Python 3.x: Ensure that you have Python installed on your machine. If not, downl
 
 2. Installation
 
-Clone the repository: Open your terminal or command prompt and run the following command:
+1. Clone the repository: Open your terminal or command prompt and run the following command:
 
-Navigate to the project directory:
+2. Navigate to the project directory:
 
-Run the calculator: Execute the Python script:
+3. Run the calculator: Execute the Python script:
 
 Usage
 
@@ -25,16 +25,56 @@ Once you have installed Python and cloned the repository, you can start using th
 
 Basic Operations
 
-Addition (1): Adds two numbers.
+* Addition (1): Adds two numbers.
 
-Subtraction (2): Subtracts the second number from the first.
+* Subtraction (2): Subtracts the second number from the first.
 
-Multiplication (3): Multiplies two numbers.
+* Multiplication (3): Multiplies two numbers.
 
-Division (4): Divides the first number by the second. The program will handle division by zero and provide an appropriate message.
+* Division (4): Divides the first number by the second. The program will handle division by zero and provide an appropriate message.
 
 Error Handling
 
-The calculator will prompt you if you enter an invalid option or attempt to divide by zero, ensuring a smooth user experience.
+* The calculator will prompt you if you enter an invalid option or attempt to divide by zero, ensuring a smooth user experience.
 
+Contributing
 
+How to Contribute
+
+Contributions to the Python Calculator are welcome! Here’s how you can help:
+
+* Fork the repository: Click the "Fork" button at the top right of this page.
+
+* Clone your fork:
+
+* Create a new branch:
+
+* Make your changes: Implement your feature or fix a bug.
+
+* Commit your changes
+
+* Push to your branch
+
+* Create a Pull Request: Open a pull request from your branch to the main branch of this repository.
+
+Contribution Ideas
+
+# * Add more complex mathematical functions (e.g., exponentiation, square root).
+
+# * Implement a graphical user interface (GUI) using Tkinter or another Python GUI library.
+
+# * Improve error handling or add unit tests.
+
+License
+
+This project is licensed under the MIT License. See the [LICENSE](https://github.com/Rahul2512002/Python-Calculator/blob/main/LICENSE) file for details.
+
+FAQ
+
+1. Can I extend the calculator with more functions?
+
+Absolutely! Feel free to fork the repository and add more operations or features.
+
+2. What if I encounter issues while using the calculator?
+
+If you run into any problems, please open an issue in the [Issues](https://github.com/Rahul2512002/Python-Calculator/issues) section, and we will do our best to help you out.
