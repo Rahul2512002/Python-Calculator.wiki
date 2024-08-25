@@ -1,29 +1,35 @@
-Home
+# Home
 
-Python-Calculator
+## Python-Calculator
 Welcome to the Python-Calculator project! This calculator is a command-line application built in Python that performs basic arithmetic operations such as addition, subtraction, multiplication, and division. This wiki will guide you through the project's setup, usage, and contribution guidelines.
 
-Getting Started
+# Getting Started
 
-1. Prerequisites
+## 1. Prerequisites
 
 Python 3.x: Ensure that you have Python installed on your machine. If not, download and install it from [Python's official website](https://www.python.org/downloads/).
 
-2. Installation
+## 2. Installation
 
 1. Clone the repository: Open your terminal or command prompt and run the following command:
 
+git clone https://github.com/Rahul2512002/Python-Calculator.git
+
 2. Navigate to the project directory:
+
+cd Python-Calculator
 
 3. Run the calculator: Execute the Python script:
 
-Usage
+python calculator.py
 
-Running the Calculator
+# Usage
+
+## Running the Calculator
 
 Once you have installed Python and cloned the repository, you can start using the calculator. Simply run the calculator.py script and follow the on-screen instructions.
 
-Basic Operations
+## Basic Operations
 
 * Addition (1): Adds two numbers.
 
@@ -33,13 +39,31 @@ Basic Operations
 
 * Division (4): Divides the first number by the second. The program will handle division by zero and provide an appropriate message.
 
-Error Handling
+## Example
+
+Select operation:
+1. Add
+2. Subtract
+3. Multiply
+4. Divide
+
+Enter choice (1/2/3/4): 1
+
+Enter first number: 8
+
+Enter second number: 4
+
+8 + 4 = 12
+
+Do you want to perform another calculation? (yes/no): yes
+
+## Error Handling
 
 * The calculator will prompt you if you enter an invalid option or attempt to divide by zero, ensuring a smooth user experience.
 
-Contributing
+# Contributing
 
-How to Contribute
+## How to Contribute
 
 Contributions to the Python Calculator are welcome! Here’s how you can help:
 
@@ -57,24 +81,24 @@ Contributions to the Python Calculator are welcome! Here’s how you can help:
 
 * Create a Pull Request: Open a pull request from your branch to the main branch of this repository.
 
-Contribution Ideas
+## Contribution Ideas
 
-# * Add more complex mathematical functions (e.g., exponentiation, square root).
+* Add more complex mathematical functions (e.g., exponentiation, square root).
 
-# * Implement a graphical user interface (GUI) using Tkinter or another Python GUI library.
+* Implement a graphical user interface (GUI) using Tkinter or another Python GUI library.
 
-# * Improve error handling or add unit tests.
+* Improve error handling or add unit tests.
 
-License
+# License
 
 This project is licensed under the MIT License. See the [LICENSE](https://github.com/Rahul2512002/Python-Calculator/blob/main/LICENSE) file for details.
 
-FAQ
+# FAQ
 
-1. Can I extend the calculator with more functions?
+## 1. Can I extend the calculator with more functions?
 
 Absolutely! Feel free to fork the repository and add more operations or features.
 
-2. What if I encounter issues while using the calculator?
+## 2. What if I encounter issues while using the calculator?
 
 If you run into any problems, please open an issue in the [Issues](https://github.com/Rahul2512002/Python-Calculator/issues) section, and we will do our best to help you out.
